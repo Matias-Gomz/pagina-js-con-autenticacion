@@ -1,0 +1,23 @@
+{
+  "name": "testeo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "testeo.js",
+  "scripts": {
+    "start": "node testeo.js",
+    "start:dev": "nodemon testeo.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
